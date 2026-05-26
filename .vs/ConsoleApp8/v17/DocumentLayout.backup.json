@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|c:\\users\\farhadjs\\source\\repos\\consoleapp8\\consoleapp8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|solutionrelative:consoleapp8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|c:\\users\\farhadjs\\source\\repos\\consoleapp8\\consoleapp8\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|solutionrelative:consoleapp8\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|c:\\users\\farhadjs\\source\\repos\\consoleapp8\\consoleapp8\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|solutionrelative:consoleapp8\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|c:\\users\\farhadjs\\source\\repos\\consoleapp8\\consoleapp8\\controller\\contactcontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|solutionrelative:consoleapp8\\controller\\contactcontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|c:\\users\\farhadjs\\source\\repos\\consoleapp8\\consoleapp8\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|solutionrelative:consoleapp8\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|c:\\users\\farhadjs\\source\\repos\\consoleapp8\\consoleapp8\\service\\\u0130nterface\\icontactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|solutionrelative:consoleapp8\\service\\\u0130nterface\\icontactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|c:\\users\\farhadjs\\source\\repos\\consoleapp8\\consoleapp8\\service\\\u0130nterface\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E96770-B36B-495C-8734-31B78D6AA523}|ConsoleApp8\\ConsoleApp8.csproj|solutionrelative:consoleapp8\\service\\\u0130nterface\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "ConsoleApp8\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "ConsoleApp8\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:26:46.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "ConsoleApp8\\Models\\Contact.cs",
+              "ToolTip": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Models\\Contact.cs",
+              "RelativeToolTip": "ConsoleApp8\\Models\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:25:46.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ConsoleApp8\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ConsoleApp8\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:33:06.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IContactService.cs",
+              "DocumentMoniker": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Service\\\u0130nterface\\IContactService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp8\\Service\\\u0130nterface\\IContactService.cs",
+              "ToolTip": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Service\\\u0130nterface\\IContactService.cs",
+              "RelativeToolTip": "ConsoleApp8\\Service\\\u0130nterface\\IContactService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:50:48.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ContactService.cs",
+              "DocumentMoniker": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Service\\\u0130nterface\\ContactService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp8\\Service\\\u0130nterface\\ContactService.cs",
+              "ToolTip": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Service\\\u0130nterface\\ContactService.cs",
+              "RelativeToolTip": "ConsoleApp8\\Service\\\u0130nterface\\ContactService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:30:21.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContactContoller.cs",
+              "DocumentMoniker": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Controller\\ContactContoller.cs",
+              "RelativeDocumentMoniker": "ConsoleApp8\\Controller\\ContactContoller.cs",
+              "ToolTip": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Controller\\ContactContoller.cs*",
+              "RelativeToolTip": "ConsoleApp8\\Controller\\ContactContoller.cs*",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:34:09.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp8\\Program.cs",
+              "ToolTip": "C:\\Users\\farhadjs\\source\\repos\\ConsoleApp8\\ConsoleApp8\\Program.cs",
+              "RelativeToolTip": "ConsoleApp8\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:14:35.089Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
